@@ -1,0 +1,23 @@
+Class :
+It is a real time thing that we can physically see it.
+
+Example :
+public class Dog{
+String name;
+}
+public static void bark() {
+System.out.println("Test");
+}
+
+
+Object :
+It is an instance of an class
+
+Example :
+public class Main {
+ public static void main (String[] args) {
+Dog myobj = new Dog();
+myobj.name = "Dog Name";
+myobj.bark();
+}
+}
